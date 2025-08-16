@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My GitHub Page</title>
+  <style>
+    :root { --bg:#f6f7fb; --card:#ffffff; --text:#1f2937; --muted:#6b7280; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      display: grid; place-items: center; min-height: 100vh;
+    }
+    .card {
+      width: min(720px, 92vw);
+      background: var(--card);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 40px); }
+    p { margin: 0 0 16px; color: var(--muted); font-size: clamp(16px, 2.5vw, 18px); }
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px; border-radius: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+    .ok {
+      display:inline-block; margin-top: 14px; padding: 10px 16px; border-radius: 10px;
+      border: 1px solid #e5e7eb;
+      text-decoration: none; color: #111827;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>🚀 Hello, GitHub Pages!</h1>
+    <p>If you can see this page, your GitHub Pages is working 🎉</p>
+    <p>Edit this file later to build your site. Start by changing the text inside <code>&lt;body&gt;</code>.</p>
+    <a class="ok" href="https://pages.github.com/" target="_blank" rel="noreferrer">GitHub Pages Docs</a>
+  </main>
+</body>
+</html>
